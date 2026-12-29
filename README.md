@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # OEIS A301375 (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` formalization targeting `google-deepmind/formal-conjectures#12825` (OEIS A301375: Zhi-Wei Sun's conjecture on representations `n = x^2 + y^2 + z^2 + w^2` with `w > 0`, `x*(y + 3*z)` a cube or half a cube, and `y <= z <= w` if `x = 0`).
